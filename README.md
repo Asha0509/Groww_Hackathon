@@ -5,6 +5,22 @@ worth?" It tells you what meaningfully changed since you personally last
 looked, and stays quiet about everything else. Built solo for Groww's "Code"
 hackathon.
 
+> 🏆 **Finalist, Code by Groww 2026:** one of 9 finalists from 2,900+ registrations.
+
+| The problem | What a naive watchlist does | What Since does |
+|---|---|---|
+| A 1:10 stock split | Reports a **-90%** crash | Adjusts for the split and reports **-0.1%** |
+| The market is closed for the weekend | Flags every stock as stale | Says **closed**; only silence while the market is open is flagged |
+| "What's new?" | Compares with a shared clock | Compares with **your own last look**, at most 5 cards, biggest move first |
+
+- Real Yahoo Finance prices for Indian stocks, refreshed every 10 seconds, plus four scripted demo scenarios
+- A deliberately naive version is kept in the repo to show side by side why it gets these wrong
+- **52 tests**, one file per module; your position survives a server restart (SQLite)
+
+![Since on Split Day: the naive -90% struck through next to Since's adjusted -0.1%](docs/screenshots/corporate_action.png)
+
+`Python` `FastAPI` `SQLite (WAL)` `httpx` `pytest` `HTML/CSS/JS`
+
 ## Table of contents
 
 1. [The problem statement](#the-problem-statement)
